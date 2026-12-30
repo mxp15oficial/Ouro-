@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17130a">
+  <meta name="description" content="OURO — plataforma de entretenimento digital.">
+  <title>OURO — Entretenimento digital</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="OURO início"><span class="brand-mark">O</span><span>OURO</span></a>
+    <div class="account"><span class="demo-tag">AMBIENTE DE DEMONSTRAÇÃO</span><button class="profile-mini" data-nav="perfil">Meu perfil</button></div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Menu principal">
+      <button class="nav-link active" data-nav="inicio">⌂ <span>Início</span></button>
+      <button class="nav-link" data-nav="promocoes">✦ <span>Promoções</span></button>
+      <button class="nav-link" data-nav="deposito">＋ <span>Depósito</span></button>
+      <button class="nav-link" data-nav="saque">↗ <span>Saque</span></button>
+      <button class="nav-link" data-nav="perfil">◉ <span>Perfil</span></button>
+      <div class="sidebar-note">Modo de preparação<br>Sem movimentação de dinheiro real.</div>
+    </aside>
+    <main id="main-content">
+      <section id="inicio" class="page active">
+        <div class="hero">
+          <div><p class="eyebrow">BEM-VINDO À OURO</p><h1>Seu próximo momento<br><em>começa aqui.</em></h1><p class="muted">Uma experiência de entretenimento digital em preparação.</p><button class="gold-button" data-nav="promocoes">Ver novidades</button></div>
+          <div class="hero-coin" aria-hidden="true">O</div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">DESTAQUES</p><h2>Explore a plataforma</h2></div><span class="muted">Catálogo demonstrativo</span></div>
+        <div class="game-grid">
+          <article class="game-card"><div class="game-art art-one">✦</div><h3>Golden Fortune</h3><p>Jogo de demonstração</p><span class="pill">GRÁTIS</span></article>
+          <article class="game-card"><div class="game-art art-two">♛</div><h3>Royal Treasure</h3><p>Jogo de demonstração</p><span class="pill">GRÁTIS</span></article>
+          <article class="game-card"><div class="game-art art-three">☀</div><h3>Sun of Gold</h3><p>Jogo de demonstração</p><span class="pill">GRÁTIS</span></article>
+          <article class="game-card"><div class="game-art art-four">◆</div><h3>Diamond Ways</h3><p>Jogo de demonstração</p><span class="pill">GRÁTIS</span></article>
+        </div>
+        <div class="notice"><strong>Ambiente demonstrativo.</strong> Os jogos e créditos exibidos nesta etapa não envolvem apostas nem dinheiro real.</div>
+      </section>
+      <section id="promocoes" class="page">
+        <p class="eyebrow">VANTAGENS OURO</p><h1>Promoções</h1><p class="muted">Área preparada para campanhas futuras, sujeitas à legislação e às autorizações aplicáveis.</p>
+        <div class="feature-grid"><article class="feature"><span>✦</span><h3>Eventos</h3><p>Campanhas e novidades da plataforma.</p><b>Em preparação</b></article><article class="feature"><span>◈</span><h3>Rebate</h3><p>Estrutura de regras e histórico, ainda sem crédito financeiro.</p><b>Desativado</b></article><article class="feature"><span>♛</span><h3>VIP</h3><p>Níveis, benefícios e critérios configuráveis.</p><b>Em preparação</b></article><article class="feature"><span>⌑</span><h3>Código de resgate</h3><p>Validação futura com regras controladas pelo administrador.</p><b>Desativado</b></article></div>
+        <h2>Histórico pendente</h2><div class="empty-state">Nenhuma promoção demonstrativa pendente.</div>
+      </section>
+      <section id="deposito" class="page">
+        <p class="eyebrow">CARTEIRA</p><h1>Depósito</h1><div class="notice warning"><strong>Depósitos reais estão desativados.</strong><br>Esta tela é apenas uma estrutura visual. Não gera QR Code Pix, cobrança ou transação.</div>
+        <div class="panel"><h2>Valores de referência</h2><p class="muted">Faixa planejada para análise futura: R$ 5,00 a R$ 50.000,00.</p><div class="amounts"><button disabled>R$ 5</button><button disabled>R$ 20</button><button disabled>R$ 50</button><button disabled>R$ 100</button><button disabled>R$ 500</button></div><label for="deposit-amount">Valor personalizado</label><input id="deposit-amount" type="number" min="5" max="50000" placeholder="R$ 0,00" disabled><button class="gold-button" disabled>Depósito indisponível</button><p class="muted small">Integração de pagamento só poderá ser ativada após validação jurídica e autorização aplicável.</p></div>
+      </section>
+      <section id="saque" class="page">
+        <p class="eyebrow">CARTEIRA</p><h1>Saque</h1><div class="notice warning"><strong>Saques reais estão desativados.</strong><br>Nenhuma chave Pix será coletada e nenhuma transferência será realizada neste ambiente.</div>
+        <div class="panel"><h2>Solicitação demonstrativa</h2><label for="withdraw-amount">Valor de referência</label><input id="withdraw-amount" type="number" placeholder="R$ 0,00" disabled><label for="pix-key">Chave Pix</label><input id="pix-key" placeholder="Indisponível nesta etapa" disabled><button class="gold-button" disabled>Saque indisponível</button></div>
+      </section>
+      <section id="perfil" class="page">
+        <p class="eyebrow">CONTA</p><h1>Meu perfil</h1><div class="profile-card"><div class="avatar">U</div><div><h2>Usuário demonstrativo</h2><p class="muted">ID: OURO-DEMO-0001</p><span class="pill">CONTA DE TESTE</span></div></div>
+        <div class="profile-grid"><article class="panel"><h3>Dados pessoais</h3><p>Nome completo <strong>Não cadastrado</strong></p><p>Telefone <strong>Não cadastrado</strong></p></article><article class="panel"><h3>Saldo demonstrativo</h3><p class="balance">0 <small>créditos fictícios</small></p><p class="muted">Sem valor monetário.</p></article><article class="panel"><h3>Histórico</h3><p>Depósitos: indisponível</p><p>Saques: indisponível</p></article><article class="panel"><h3>Central de ajuda</h3><p>Suporte, segurança e relatórios serão conectados em etapa própria.</p></article></div>
+      </section>
+    </main>
+  </div>
+  <footer>© OURO — Plataforma em desenvolvimento. Demonstração sem dinheiro real.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
